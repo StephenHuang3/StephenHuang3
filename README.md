@@ -2,7 +2,7 @@
 
 I'm a **Waterloo Computer Science graduate** 📚, specializing in Machine Learning, Infrastructure, and Full Stack Development. My career goal is to innovate and make a significant impact as a Machine Learning and Infrastructure Engineer.
 
-I'm eager to apply my skills in a challenging full time position starting **Summer of 2026**.
+I'm eager to apply my skills in challenging full time positions.
 
 ## Skills 🔭
 
