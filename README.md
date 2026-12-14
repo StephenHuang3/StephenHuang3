@@ -1,6 +1,6 @@
 # Hello there, I'm Stephen! 👋
 
-I'm a fourth-year **Computer Science student at the University of Waterloo** 📚, specializing in Machine Learning, Infrastructure, and Full Stack Development. My career goal is to innovate and make a significant impact as a Machine Learning and Infrastructure Engineer.
+I'm a **Waterloo Computer Science graduate** 📚, specializing in Machine Learning, Infrastructure, and Full Stack Development. My career goal is to innovate and make a significant impact as a Machine Learning and Infrastructure Engineer.
 
 I'm eager to apply my skills in a challenging full time position starting **Summer of 2026**.
 
